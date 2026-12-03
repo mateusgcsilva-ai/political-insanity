@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-388" y="227" sprite="urna_placeholder" scale="0.6" camx="0" camy="0" icon="urna">
+	<anim name="idle" anim="urna"/>
+	<anim name="singLEFT" anim="urna"/>
+	<anim name="singDOWN" anim="urna"/>
+	<anim name="singUP" anim="urna"/>
+	<anim name="singRIGHT" anim="urna"/>
+</character>

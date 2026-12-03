@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="escola" folder="/">
+	<sprite name="bg" sprite="escola" x="-426" y="-140" scale="0.7" skewx="0" skewy="0"/>
+	<girlfriend x="418" y="-22" scale="0.5" scroll="0.95"/>
+	<dad x="176" y="-90" camxoffset="120" camyoffset="120" scale="0.5"/>
+	<boyfriend x="720" y="80"/>
+</stage>
