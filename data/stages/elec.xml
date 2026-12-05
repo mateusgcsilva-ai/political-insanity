@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/elec/" name="eleições" zoom="0.85" opponentZoom="1.3" playerZoom="1.1">
+    <sprite name="bg" sprite="bg"/>
+    <dad x="-10" camxoffset="170" camyoffset="0"/>
+    <boyfriend x="1140" y="40" camxoffset="-287" camyoffset="0"/>
+</stage>
