@@ -1,0 +1,15 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"hard",
+		"clt"
+	],
+	"color": "#FFFFFF",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "8 de Janeiro",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 114
+}
