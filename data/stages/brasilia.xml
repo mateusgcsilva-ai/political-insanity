@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="brasilia" folder="stages/brasilia/" zoom="0.7">
+    <sprite name="bg" sprite="bg" scale="1.7"/>
+    <dad x="74" y="130"/>
+    <boyfriend x="1000" y="130"/>
+</stage>
