@@ -1,11 +1,12 @@
 {
+	"customValues": {},
+	"color": "#EE3A3A",
 	"opponentModeAllowed": true,
-	"icon": "face",
+	"icon": "luli",
 	"difficulties": [
 		"hard",
 		"clt"
 	],
-	"color": "#FFFFFF",
 	"coopAllowed": true,
 	"stepsPerBeat": 4,
 	"displayName": "8 de Janeiro",

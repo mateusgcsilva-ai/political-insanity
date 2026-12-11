@@ -1,11 +1,12 @@
 {
+	"customValues": {},
+	"color": "#FFFFFF",
 	"opponentModeAllowed": true,
-	"icon": "face",
+	"icon": "urna",
 	"difficulties": [
 		"hard",
 		"clt"
 	],
-	"color": "#FFFFFF",
 	"coopAllowed": true,
 	"stepsPerBeat": 4,
 	"displayName": "Urna",
